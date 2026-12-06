@@ -9,6 +9,11 @@ runs write identical bytes.
 Revision fix (2026-12-06): entry.png re-rendered — map caption moved clear
 of the DATE CHECK border, brief 26 trimmed to one line, hero suns/flag and
 the Riyadh burst unclipped from their pills/circles. Behaviour unchanged.
+
+v2 (2026-12-06): entry.png re-rendered again — facts updated to the final
+Dec 5 outcomes (Fort Hood execution carried out, Reko Diq siege ended, Kyiv
+toll 12, F-16 friendly-fire probe, Gambia count under way), sports briefs
+upgraded to results, new brief 36 (SpaceX NROL-132). Behaviour unchanged.
 """
 import hashlib
 import os
